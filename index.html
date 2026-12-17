@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pink Art's Papelaria</title>
+<meta name="claude:search" content="Site de uma papelaria personalizada com topos de bolo, convites, caixinhas, tags e adesivos. A pessoa monta o pedido escolhendo a peça, um entre dezenas de temas, o texto, a letra e as cores, vê a prévia ao vivo e envia tudo pronto pelo WhatsApp. Visual limpo em branco e rosa, com fotos de trabalhos reais. Também chamado de loja de topo de bolo, papelaria de festa ou personalizador de convites.">
+<meta name="description" content="Topos de bolo, convites, caixinhas, tags e adesivos personalizados. Monte seu pedido com tema e cores e envie pelo WhatsApp.">
+<meta property="og:title" content="Pink Art's Papelaria Personalizada">
+<meta property="og:description" content="Monte seu topo de bolo ou convite, escolha o tema e as cores e peça pelo WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Caveat:wght@700&family=Dancing+Script:wght@700&family=Nunito:wght@400;600;800;900&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Pink Art's Papelaria Personalizada","telephone":"+55 71 98380-6545","sameAs":["https://www.instagram.com/pink_arts23/"]}</script>
+<style>
+/* Plano: branco limpo com faixas rosa-claro; pink como cor de ação, vinho no texto, amarelo só como brilho. O personalizador é o centro da página. */
+:root{color-scheme:light;--bg:#fff;--soft:#fff3f8;--card:#fff;--ink:#3d0f24;--mute:#7a4a60;--line:#f2d3e1;--pink:#d1136d;--pink2:#a80d57;--sun:#ffc933;--shadow:0 10px 30px #5a10301a;--hand:'Caveat','Segoe Script',cursive;--txt:'Nunito','Trebuchet MS',system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1a0d14;--soft:#24121b;--card:#2b1621;--ink:#fbe8f1;--mute:#d9b3c5;--line:#4a2638;--pink:#e0287f;--pink2:#ff7ab8;--shadow:0 10px 30px #0006}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1a0d14;--soft:#24121b;--card:#2b1621;--ink:#fbe8f1;--mute:#d9b3c5;--line:#4a2638;--pink:#e0287f;--pink2:#ff7ab8;--shadow:0 10px 30px #0006}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--txt);overflow-x:clip;padding-top:env(safe-area-inset-top,0px)}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:900;line-height:1.05;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,6vw,3.3rem)}h2{font-size:clamp(1.9rem,4.6vw,2.6rem)}
+a{color:inherit}:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100%,1180px);margin-inline:auto;padding-inline:max(18px,env(safe-area-inset-left,0px)) max(18px,env(safe-area-inset-right,0px))}
+section{padding-block:64px}.soft{background:var(--soft)}
+.lead{color:var(--mute);font-size:1.08rem;margin-top:10px;max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;border:0;background:var(--pink);color:#fff;font:800 1rem var(--txt);text-decoration:none;cursor:pointer;transition:background .15s,transform .15s}
+.btn:hover{background:var(--pink2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}.btn.ghost:hover{border-color:var(--pink);background:transparent}
+.ico{width:20px;height:20px;fill:currentColor;flex:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.1.1.3 0 .5-.1.2-.2.3-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></symbol></svg>
+
+<style>
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px}
+.logo{display:flex;align-items:center;gap:8px;font:700 2rem/1 var(--hand);color:var(--pink);text-decoration:none}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 4px #ffc93355}
+.top nav{display:flex;gap:22px;font-weight:800;font-size:.95rem}
+.top nav a{text-decoration:none;color:var(--mute)}.top nav a:hover{color:var(--pink)}
+.top .btn{min-height:42px;padding:8px 18px;font-size:.92rem}
+@media(max-width:900px){.top nav{display:none}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#inicio"><span class="dot" aria-hidden="true"></span>Pink Art's</a>
+  <nav aria-label="Seções"><a href="#pecas-sec">Peças</a><a href="#monte">Monte seu pedido</a><a href="#como">Como funciona</a><a href="#quem">Quem faz</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="btn" data-wa href="#"><svg class="ico"><use href="#wa"/></svg>WhatsApp</a>
+</div></header>
+
+<main id="inicio">
+<style>
+.hero{background:linear-gradient(180deg,var(--soft),var(--bg));padding-block:44px 56px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .sub{font-size:1.18rem;color:var(--mute);margin:18px 0 28px;max-width:40ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.pontos{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:10px;font-weight:700}
+.pontos li{display:flex;gap:10px;align-items:center}
+.pontos li::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--sun);transform:rotate(45deg);flex:none}
+.fotos{display:grid;grid-template-columns:1fr 1fr;align-items:start;padding:10px 6px 20px}
+.pol{margin:0;background:#fff;padding:10px 10px 8px;border-radius:8px;box-shadow:var(--shadow)}
+.pol img{display:block;width:100%;height:auto;border-radius:4px}
+.pol figcaption{font:700 1.25rem/1.2 var(--hand);color:#5a1030;text-align:center;padding-top:6px}
+.pol.a{transform:rotate(-4deg);margin-right:-12%;position:relative;z-index:1}
+.pol.b{transform:rotate(4deg);margin-top:18%}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:26px}.fotos{order:-1;max-width:460px;justify-self:center}}
+</style>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Topos de bolo, convites e mimos com a sua cara.</h1>
+    <p class="sub">Escolha o tema, o nome e as cores, veja a prévia na hora e mande o pedido pronto pelo WhatsApp.</p>
+    <div class="cta"><a class="btn" href="#monte">Montar meu pedido</a><a class="btn ghost" data-wa href="#"><svg class="ico"><use href="#wa"/></svg>Falar no WhatsApp</a></div>
+    <ul class="pontos"><li>Mais de 25 temas para bolo, festa e presente</li><li>Cores do seu jeito, com paletas prontas ou livres</li><li>Você aprova a arte antes de imprimir</li></ul>
+  </div>
+  <div class="fotos">
+    <figure class="pol a"><img src="topo-sao-joao.webp" width="640" height="851" alt="Topo de bolo de São João com fogueira, milho, girassóis, bandeirinhas e o número 66"><figcaption>São João, 66 anos</figcaption></figure>
+    <figure class="pol b"><img src="topo-simposio-familia.webp" width="640" height="786" alt="Topo de bolo amarelo do Simpósio da Família, com Bíblia aberta e silhueta de família"><figcaption>Simpósio da Família</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+.grid-p{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.pc{display:flex;gap:16px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;color:var(--ink);font:inherit;cursor:pointer;text-decoration:none;transition:border-color .15s,transform .15s}
+.pc:hover{border-color:var(--pink);transform:translateY(-2px)}
+.pc svg{width:64px;height:64px;flex:none;background:var(--soft);border-radius:14px;padding:6px}
+.pc b{display:block;font-size:1.08rem;font-weight:900}.pc span{color:var(--mute);font-size:.94rem}
+@media(max-width:860px){.grid-p{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.grid-p{grid-template-columns:1fr}}
+</style>
+<section id="pecas-sec"><div class="wrap">
+  <h2>O que dá para pedir</h2>
+  <p class="lead">Toque em uma peça para começar a montar. Tudo pode sair no mesmo tema, para a festa ficar combinando.</p>
+  <div class="grid-p" id="cards"></div>
+</div></section>
+
+<style>
+.cfg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start;margin-top:30px}
+.stage-col{position:sticky;top:84px;display:grid;gap:10px}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);aspect-ratio:1/1.05;display:grid;place-items:center;padding:16px;overflow:hidden}
+.stage svg{width:100%;height:100%;max-height:100%}
+.note{font-size:.88rem;color:var(--mute);text-align:center}
+.steps{display:grid;gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin:0;display:grid;gap:12px}
+.step legend{float:left;width:100%;display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.1rem;padding:0;margin-bottom:4px}
+.step legend b{width:30px;height:30px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-size:.95rem;flex:none}
+.hint{font-size:.9rem;color:var(--mute);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input,.temas input,.pals input{position:absolute;opacity:0;pointer-events:none}
+.chips label{min-height:44px;display:inline-flex;align-items:center;padding:8px 16px;border:2px solid var(--line);border-radius:999px;font-weight:800;font-size:.95rem;cursor:pointer;background:var(--card)}
+.chips.sm label{min-height:38px;padding:6px 13px;font-size:.88rem}
+.chips input:checked+label{background:var(--pink);border-color:var(--pink);color:#fff}
+.chips input:focus-visible+label,.temas input:focus-visible+label,.pals input:focus-visible+label{outline:3px solid var(--pink);outline-offset:2px}
+.temas{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px;max-height:330px;overflow-y:auto;padding:4px 2px}
+.temas label{display:grid;justify-items:center;gap:4px;padding:8px 4px;border:2px solid var(--line);border-radius:14px;cursor:pointer;text-align:center;font-size:.8rem;font-weight:800;line-height:1.15;background:var(--card)}
+.temas svg{width:58px;height:58px}
+.temas input:checked+label{border-color:var(--pink);box-shadow:0 0 0 3px #d1136d33}
+.temas label[hidden]{display:none}
+.campos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.campos .full{grid-column:1/-1}
+.campo{display:grid;gap:6px}.campo label{font-weight:800;font-size:.92rem}
+.campo small{color:var(--mute);font-size:.82rem}
+input[type=text],input[type=number],input[type=date],select,textarea{width:100%;font:600 16px var(--txt);color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:11px 13px;min-height:46px}
+input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
+textarea{resize:vertical}
+.pals{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px}
+.pals label{display:flex;align-items:center;gap:8px;padding:8px 10px;border:2px solid var(--line);border-radius:12px;cursor:pointer;font-size:.84rem;font-weight:800;background:var(--card);min-height:44px}
+.pals input:checked+label{border-color:var(--pink);box-shadow:0 0 0 3px #d1136d33}
+.sw{display:flex;flex:none}.sw i{width:14px;height:22px;display:block;border:1px solid #0002}.sw i:first-child{border-radius:6px 0 0 6px}.sw i:last-child{border-radius:0 6px 6px 0}
+.cores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cor{display:grid;gap:6px;justify-items:center;font-size:.84rem;font-weight:800;text-align:center}
+.cor input{width:100%;height:48px;border:2px solid var(--line);border-radius:12px;padding:3px;background:var(--bg);cursor:pointer}
+.send{display:grid;gap:12px;position:relative}
+.send .big{min-height:56px;font-size:1.08rem}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.erro{background:#fde2e4;color:#7f1022;border:1px solid #f5a3ad;border-radius:12px;padding:12px 14px;font-weight:700;font-size:.95rem}
+.erro ul{margin:4px 0 0;padding-left:18px}
+.ok{color:var(--pink2);font-weight:800;font-size:.92rem;min-height:1.3em;text-align:center}
+.send details summary{cursor:pointer;font-weight:800;color:var(--mute);min-height:44px;display:flex;align-items:center}
+.send textarea{font:500 14px/1.45 var(--txt)}
+@media(max-width:900px){.cfg{grid-template-columns:1fr;gap:16px}.stage-col{top:64px;z-index:5;background:var(--soft);padding-block:8px 4px;margin-inline:-6px;padding-inline:6px}.stage{aspect-ratio:auto;height:36vh;min-height:220px;padding:10px}.note{font-size:.8rem}}
+@media(max-width:520px){.campos,.row2{grid-template-columns:1fr}.cores{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="monte" class="soft"><div class="wrap">
+  <h2>Monte seu pedido</h2>
+  <p class="lead">Escolha a peça, o tema e as cores. A prévia muda na hora, e o pedido vai organizado para o WhatsApp da Pink Art's.</p>
+  <div class="cfg">
+    <div class="stage-col"><div class="stage" id="prev" aria-live="polite"></div><p class="note">Prévia ilustrativa. A arte final é desenhada para você e aprovada antes de imprimir.</p></div>
+    <form class="steps" id="f" novalidate>
+      <fieldset class="step"><legend><b>1</b>Peça</legend><div class="chips" id="pecas"></div></fieldset>
+      <fieldset class="step"><legend><b>2</b>Tema</legend>
+        <div class="chips sm" id="cats"></div>
+        <div class="temas" id="temas"></div>
+        <p class="hint">Não achou o tema? Escolha o mais parecido e conte a ideia nas observações.</p>
+      </fieldset>
+      <fieldset class="step"><legend><b>3</b>Texto</legend>
+        <div class="campos">
+          <div class="campo"><label for="nome">Nome na arte</label><input type="text" id="nome" maxlength="20" placeholder="Ex.: Bruna" autocomplete="off"></div>
+          <div class="campo"><label for="num">Idade ou número</label><input type="text" id="num" maxlength="3" inputmode="numeric" placeholder="Ex.: 7" autocomplete="off"></div>
+          <div class="campo full"><label for="frase">Frase</label><input type="text" id="frase" maxlength="32" autocomplete="off"><small>Cada tema sugere uma frase. Pode trocar à vontade.</small></div>
+          <div class="campo full"><span class="hint">Estilo da letra</span><div class="chips sm" id="letras"></div></div>
+        </div>
+      </fieldset>
+      <fieldset class="step"><legend><b>4</b>Cores</legend>
+        <span class="hint">Paletas prontas</span><div class="pals" id="pals"></div>
+        <span class="hint">Ou escolha cada cor</span>
+        <div class="cores">
+          <label class="cor">Principal<input type="color" id="cp" value="#e5207f"></label>
+          <label class="cor">Destaque<input type="color" id="ca" value="#ffc933"></label>
+          <label class="cor">Fundo<input type="color" id="cf" value="#fff5f9"></label>
+          <label class="cor">Texto<input type="color" id="ct" value="#5a1030"></label>
+        </div>
+      </fieldset>
+      <fieldset class="step"><legend><b>5</b>Seu pedido</legend>
+        <div class="campos">
+          <div class="campo"><label for="cliente">Seu nome</label><input type="text" id="cliente" maxlength="40" autocomplete="name"></div>
+          <div class="campo"><label for="qtd">Quantidade</label><input type="number" id="qtd" min="1" max="9999" step="1" value="1" inputmode="numeric"></div>
+          <div class="campo"><label for="data">Data do evento</label><input type="date" id="data"></div>
+          <div class="campo"><label for="receber">Como quer receber</label><select id="receber"><option value="A combinar">A combinar</option><option value="Retirada">Retirada</option><option value="Entrega">Entrega</option></select></div>
+          <div class="campo full"><label for="bairro">Bairro <small>(se for entrega)</small></label><input type="text" id="bairro" maxlength="40" autocomplete="off"></div>
+          <div class="campo full"><label for="obs">Observações</label><textarea id="obs" rows="3" maxlength="400" placeholder="Ex.: quero o nome em dourado, tema do time do coração, foto da aniversariante..."></textarea></div>
+        </div>
+      </fieldset>
+      <div class="send">
+        <div class="erro" id="erro" role="alert" hidden></div>
+        <a class="btn big" id="envia" href="#" target="_blank" rel="noopener"><svg class="ico"><use href="#wa"/></svg>Enviar pedido no WhatsApp</a>
+        <div class="row2"><button type="button" class="btn ghost" id="copiar">Copiar mensagem</button><button type="button" class="btn ghost" id="limpar">Recomeçar</button></div>
+        <p class="ok" id="okmsg" aria-live="polite"></p>
+        <details id="det"><summary>Ver a mensagem que será enviada</summary><textarea id="msg" rows="12" readonly aria-label="Mensagem do pedido"></textarea></details>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+<style>
+.passos{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:p}
+.passos li{counter-increment:p;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.passos li::before{content:counter(p);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--soft);color:var(--pink);font:900 1.2rem var(--txt);margin-bottom:12px}
+.passos b{display:block;font-size:1.1rem;font-weight:900;margin-bottom:4px}
+.passos span{color:var(--mute);font-size:.96rem}
+@media(max-width:860px){.passos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.passos{grid-template-columns:1fr}}
+</style>
+<section id="como"><div class="wrap">
+  <h2>Como funciona</h2>
+  <ol class="passos">
+    <li><b>Monte ou conte a ideia</b><span>Use o personalizador ou chame no WhatsApp com o tema, o nome e a data.</span></li>
+    <li><b>Receba a arte</b><span>A Pink Art's desenha a peça e envia para você ver como vai ficar.</span></li>
+    <li><b>Ajuste e aprove</b><span>Peça as mudanças que quiser. Só vai para impressão depois do seu ok.</span></li>
+    <li><b>Produção e entrega</b><span>Combinamos o prazo e a forma de receber: retirada ou entrega.</span></li>
+  </ol>
+</div></section>
+
+<style>
+.quem{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:44px;align-items:center}
+.quem img{width:100%;height:auto;border-radius:28px;box-shadow:var(--shadow);display:block}
+.quem p{color:var(--mute);font-size:1.1rem;margin-top:14px;max-width:48ch}
+.quem .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media(max-width:760px){.quem{grid-template-columns:1fr;gap:24px}.quem img{max-width:380px;justify-self:center}}
+</style>
+<section id="quem" class="soft"><div class="wrap quem">
+  <img src="quem-faz.webp" width="720" height="722" loading="lazy" alt="Criadora da Pink Art's sorrindo, com vestido pink, em meio a confetes">
+  <div>
+    <h2>Quem está por trás de cada peça</h2>
+    <p>Oi! Eu sou a criadora da Pink Art's. Desenho cada topo, convite e lembrancinha a partir da sua ideia: o tema, as cores e o nome de quem vai ser celebrado.</p>
+    <p>Antes de imprimir, você vê a arte e pede os ajustes que quiser, tudo pelo WhatsApp.</p>
+    <div class="cta"><a class="btn" data-wa href="#"><svg class="ico"><use href="#wa"/></svg>Conversar comigo</a><a class="btn ghost" href="https://www.instagram.com/pink_arts23/" target="_blank" rel="noopener">Ver trabalhos no Instagram</a></div>
+  </div>
+</div></section>
+
+<style>
+.faq{max-width:780px;margin-top:26px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
+.faq summary{list-style:none;cursor:pointer;padding:16px 20px;font-weight:900;display:flex;justify-content:space-between;gap:16px;min-height:52px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--pink);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{padding:0 20px 18px;color:var(--mute)}
+</style>
+<section id="duvidas"><div class="wrap">
+  <h2>Dúvidas frequentes</h2>
+  <div class="faq">
+    <details><summary>Como faço o pedido?</summary><p>Monte a peça no personalizador e toque em "Enviar pedido no WhatsApp". A mensagem já sai com peça, tema, texto, cores, quantidade e data. Se preferir, chame direto no WhatsApp e conte a ideia.</p></details>
+    <details><summary>Posso pedir um tema que não está na lista?</summary><p>Pode. Escolha o tema mais parecido e explique a ideia nas observações. A arte é desenhada para você.</p></details>
+    <details><summary>Preciso ter a arte pronta?</summary><p>Não. Basta mandar o tema, as cores e o nome. Se já tiver uma referência, mande junto pelo WhatsApp.</p></details>
+    <details><summary>Quanto custa e qual é o prazo?</summary><p>Depende da peça, da quantidade e do acabamento. Envie o pedido pelo WhatsApp para receber o orçamento e combinar a data.</p></details>
+    <details><summary>As cores da prévia são exatamente as da impressão?</summary><p>A prévia serve para escolher o estilo. A cor impressa pode variar um pouco conforme o papel, por isso a arte final é aprovada com você antes.</p></details>
+    <details><summary>Onde vejo mais trabalhos?</summary><p>No Instagram @pink_arts23 e no WhatsApp (71) 98380-6545.</p></details>
+  </div>
+</div></section>
+
+<style>
+.fim{background:var(--pink);color:#fff;text-align:center}
+.fim h2{color:#fff}.fim p{margin:12px auto 22px;font-size:1.12rem;max-width:40ch;opacity:.95}
+.fim .tel{font:900 clamp(2rem,7vw,3.2rem)/1.1 var(--txt);margin-bottom:22px}
+.fim .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.fim .btn{background:#fff;color:#a80d57}.fim .btn:hover{background:var(--sun);color:#5a1030}
+.fim .btn.ghost{background:transparent;color:#fff;border-color:#ffffff99}
+footer{background:#3d0f24;color:#fbe8f1;padding-block:30px calc(96px + env(safe-area-inset-bottom,0px));font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+footer .logo{color:#fbe8f1}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;box-shadow:0 8px 20px #0003;transition:opacity .2s,transform .2s}
+.fab.off{opacity:0;transform:translateY(20px);pointer-events:none}
+</style>
+<section class="fim"><div class="wrap">
+  <h2>Vamos dar forma à sua ideia?</h2>
+  <p>Chame a Pink Art's no WhatsApp e peça o seu orçamento.</p>
+  <div class="tel" id="tel">(71) 98380-6545</div>
+  <div class="row"><a class="btn" data-wa href="#"><svg class="ico"><use href="#wa"/></svg>Pedir orçamento</a><button class="btn ghost" type="button" id="cpnum">Copiar número</button></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo" href="#inicio"><span class="dot" aria-hidden="true"></span>Pink Art's</a>
+  <span>Papelaria personalizada · WhatsApp (71) 98380-6545 · <a href="https://www.instagram.com/pink_arts23/" target="_blank" rel="noopener">Instagram @pink_arts23</a></span>
+</div></footer>
+<a class="btn fab" id="fab" data-wa href="#" aria-label="Pedir orçamento no WhatsApp"><svg class="ico"><use href="#wa"/></svg>WhatsApp</a>
+
+<script>
+{
+const NUM='5571983806545', KEY='pinkarts_pedido_v1', PADRAO="Olá, Pink Art's! Quero pedir um orçamento.";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wa=t=>'https://wa.me/'+NUM+'?text='+encodeURIComponent(t);
+
+/* links gerais de WhatsApp: um só caminho */
+document.querySelectorAll('a[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa||PADRAO);a.target='_blank';a.rel='noopener'});
+
+/* desenhos originais (centro 0,0, caixa ~100) */
+const M={
+coroa:c=>`<path d="M-42 22-48-22-22 0 0-38 22 0 48-22 42 22Z" fill="${c.a}" stroke="${c.t}" stroke-width="4" stroke-linejoin="round"/><rect x="-44" y="18" width="88" height="14" rx="5" fill="${c.a}" stroke="${c.t}" stroke-width="4"/><circle cy="-40" r="7" fill="${c.p}"/><circle cx="-48" cy="-24" r="6" fill="${c.p}"/><circle cx="48" cy="-24" r="6" fill="${c.p}"/>`,
+coracao:c=>`<path d="M0 38C-58 2-52-40-24-40-10-40 0-30 0-20 0-30 10-40 24-40 52-40 58 2 0 38Z" fill="${c.p}" stroke="#fff" stroke-width="5"/>`,
+balao:c=>`<path d="M0-48C-30-48-36-18-30-4-24 14-8 26 0 28 8 26 24 14 30-4 36-18 30-48 0-48Z" fill="${c.p}" stroke="#fff" stroke-width="3"/><path d="M-5 28h10l-5 8z" fill="${c.p}"/><path d="M0 36c-8 8 8 12 0 22" stroke="${c.t}" stroke-width="2" fill="none"/><ellipse cx="-12" cy="-28" rx="6" ry="10" fill="#fff" opacity=".5"/>`,
+estrela:c=>`<polygon points="0,-50 12,-16 48,-15 19,6 29,42 0,21 -29,42 -19,6 -48,-15 -12,-16" fill="${c.a}" stroke="${c.t}" stroke-width="4" stroke-linejoin="round"/>`,
+flor:c=>{let s='';for(let i=0;i<6;i++){const r=i*Math.PI/3;s+=`<circle cx="${(Math.cos(r)*24).toFixed(1)}" cy="${(Math.sin(r)*24).toFixed(1)}" r="17" fill="${c.p}" stroke="#fff" stroke-width="3"/>`}return s+`<circle r="15" fill="${c.a}" stroke="#fff" stroke-width="3"/>`},
+confete:c=>[[-34,-30,0],[20,-38,1],[38,-6,0],[-40,8,1],[-10,30,0],[30,30,1],[2,-8,1],[-22,-4,0]].map((q,i)=>{const k=[c.p,c.a,c.t][i%3];return q[2]?`<circle cx="${q[0]}" cy="${q[1]}" r="6" fill="${k}"/>`:`<rect x="${q[0]-7}" y="${q[1]-3}" width="14" height="6" rx="2" fill="${k}" transform="rotate(${i*37} ${q[0]} ${q[1]})"/>`}).join(''),
+fogueira:()=>`<rect x="-42" y="20" width="84" height="12" rx="6" fill="#7a4a24" transform="rotate(12)"/><rect x="-42" y="20" width="84" height="12" rx="6" fill="#8b5a2b" transform="rotate(-12)"/><path d="M0-46C14-26 34-14 28 8 24 24 12 30 0 30-12 30-26 22-28 6-30-10-16-18-10-30-6-18 2-14 0-46Z" fill="#f97316"/><path d="M0-14C8-2 16 6 12 16 10 24 4 26 0 26-6 26-12 22-12 14-12 4-4 0 0-14Z" fill="#fde047"/>`,
+milho:()=>{let s='<ellipse rx="17" ry="38" fill="#facc15" stroke="#d99a00" stroke-width="3"/>';for(let y=-28;y<=28;y+=9)for(let x=-8;x<=8;x+=8)s+=`<circle cx="${x}" cy="${y}" r="3.2" fill="#e0a800"/>`;return s+'<path d="M-4 42C-32 22-32-10-24-32-12-8-8 12-4 42Z" fill="#4d9a3b"/><path d="M4 42C32 22 32-10 24-32 12-8 8 12 4 42Z" fill="#3f8a32"/>'},
+girassol:()=>{let s='';for(let i=0;i<14;i++)s+=`<ellipse cy="-30" rx="8" ry="18" fill="#facc15" stroke="#e0a800" stroke-width="2" transform="rotate(${(i*360/14).toFixed(1)})"/>`;return s+'<circle r="20" fill="#6b3e1f"/><circle r="13" fill="#7c4a26"/>'},
+mascara:c=>`<path d="M44-14 60-40" stroke="${c.a}" stroke-width="5" stroke-linecap="round"/><circle cx="58" cy="-42" r="7" fill="${c.a}"/><path d="M-48-10C-40-26-14-24 0-12 14-24 40-26 48-10 46 12 26 20 12 12 6 8 2 4 0 4-2 4-6 8-12 12-26 20-46 12-48-10Z" fill="${c.p}" stroke="${c.t}" stroke-width="3"/><ellipse cx="-22" cy="-4" rx="10" ry="6" fill="${c.f}"/><ellipse cx="22" cy="-4" rx="10" ry="6" fill="${c.f}"/><circle cx="-36" cy="-18" r="4" fill="${c.a}"/><circle cx="36" cy="-18" r="4" fill="${c.a}"/>`,
+caneca:c=>`<rect x="-28" y="-22" width="46" height="60" rx="6" fill="#fbbf24" stroke="${c.t}" stroke-width="4"/><path d="M18-10h10a10 10 0 0 1 10 10v12a10 10 0 0 1-10 10h-10" fill="none" stroke="${c.t}" stroke-width="5"/><g fill="#fff" stroke="${c.t}" stroke-width="3"><circle cx="-20" cy="-26" r="10"/><circle cx="-4" cy="-31" r="12"/><circle cx="12" cy="-26" r="10"/></g><circle cx="-12" cy="10" r="3" fill="#fff"/><circle cx="2" cy="22" r="2.5" fill="#fff"/>`,
+arvore:c=>`<rect x="-7" y="30" width="14" height="14" fill="#7a4a24"/><path d="M0-40 26-6H14L36 30H-36L-14-6H-26Z" fill="${c.p}" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><polygon points="0,-58 5,-46 18,-46 8,-38 12,-26 0,-33 -12,-26 -8,-38 -18,-46 -5,-46" fill="${c.a}"/><circle cx="-10" cy="4" r="4" fill="${c.a}"/><circle cx="12" cy="16" r="4" fill="#e11d48"/><circle cx="-16" cy="22" r="4" fill="#e11d48"/><circle cx="6" cy="-14" r="4" fill="${c.a}"/>`,
+biblia:c=>`<path d="M0-26C-14-34-34-34-48-28V30C-34 24-14 24 0 32Z" fill="#fff" stroke="${c.t}" stroke-width="3" stroke-linejoin="round"/><path d="M0-26C14-34 34-34 48-28V30C34 24 14 24 0 32Z" fill="#fff" stroke="${c.t}" stroke-width="3" stroke-linejoin="round"/><g stroke="#b8b0a8" stroke-width="2"><path d="M-38-16H-10M-38-6H-10M-38 4H-10M-38 14H-14M10-16H38M10-6H38M10 4H38M10 14H34"/></g><path d="M6 30V46L11 41 16 46V28" fill="${c.p}"/>`,
+pomba:c=>`<path d="M-44 6C-34-12-14-16 2-8 10-24 28-30 42-24 30-16 26-8 24 0 34 2 44 8 48 16 34 14 20 16 10 22-6 30-28 28-44 6Z" fill="#fff" stroke="${c.t}" stroke-width="3" stroke-linejoin="round"/><circle cx="-30" cy="2" r="2.8" fill="${c.t}"/><path d="M-45 5l-10-1 9 7z" fill="${c.a}"/><path d="M-20 24c-4 10 4 14 8 20" stroke="${c.p}" stroke-width="3" fill="none"/><ellipse cx="-8" cy="40" rx="7" ry="4" fill="${c.p}"/>`,
+dino:c=>`<path d="M-20-12l6-14 6 14M-4-12l6-14 6 14" fill="${c.a}" stroke="${c.t}" stroke-width="2" stroke-linejoin="round"/><path d="M-48 18C-40 4-26-10-6-10H10C10-24 14-38 28-40 40-42 50-32 46-22 44-16 36-14 28-14V0C38 8 42 18 42 28H30V40H20V30H-10V40H-20V28C-30 28-40 26-48 18Z" fill="${c.p}" stroke="${c.t}" stroke-width="3" stroke-linejoin="round"/><circle cx="34" cy="-30" r="3.5" fill="${c.t}"/>`,
+peixe:c=>`<path d="M-28 0-50-18V18Z" fill="${c.a}" stroke="${c.t}" stroke-width="3" stroke-linejoin="round"/><path d="M-32 0C-20-26 18-28 36 0 18 28-20 26-32 0Z" fill="${c.p}" stroke="${c.t}" stroke-width="3"/><path d="M2-18C10-6 10 6 2 18" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/><circle cx="22" cy="-4" r="4" fill="${c.t}"/><g fill="none" stroke="${c.t}" stroke-width="2"><circle cx="42" cy="-26" r="5"/><circle cx="50" cy="-40" r="3.5"/></g>`,
+foguete:c=>`<path d="M-10 20 0 46 10 20Z" fill="#f97316"/><path d="M0-50C16-36 20-12 18 20H-18C-20-12-16-36 0-50Z" fill="#fff" stroke="${c.t}" stroke-width="3"/><circle cy="-14" r="9" fill="${c.a}" stroke="${c.t}" stroke-width="3"/><path d="M-18 4-34 26-18 22ZM18 4 34 26 18 22Z" fill="${c.p}" stroke="${c.t}" stroke-width="3" stroke-linejoin="round"/><path d="M-12-36Q0-46 12-36" fill="none" stroke="${c.p}" stroke-width="5"/>`,
+arcoiris:()=>['#ef4444','#f59e0b','#facc15','#22c55e','#3b82f6','#8b5cf6'].map((k,i)=>{const r=46-i*7;return `<path d="M${-r} 16A${r} ${r} 0 0 1 ${r} 16" fill="none" stroke="${k}" stroke-width="7"/>`}).join('')+'<g fill="#fff" stroke="#d6d9de" stroke-width="2"><circle cx="-44" cy="18" r="12"/><circle cx="-30" cy="24" r="10"/><circle cx="44" cy="18" r="12"/><circle cx="30" cy="24" r="10"/></g>',
+borboleta:c=>`<ellipse cx="-22" cy="-14" rx="24" ry="18" fill="${c.p}" stroke="#fff" stroke-width="3" transform="rotate(-25 -22 -14)"/><ellipse cx="22" cy="-14" rx="24" ry="18" fill="${c.p}" stroke="#fff" stroke-width="3" transform="rotate(25 22 -14)"/><ellipse cx="-16" cy="16" rx="15" ry="12" fill="${c.a}" stroke="#fff" stroke-width="3" transform="rotate(20 -16 16)"/><ellipse cx="16" cy="16" rx="15" ry="12" fill="${c.a}" stroke="#fff" stroke-width="3" transform="rotate(-20 16 16)"/><rect x="-4" y="-26" width="8" height="52" rx="4" fill="${c.t}"/><path d="M-2-26-12-42M2-26 12-42" stroke="${c.t}" stroke-width="2.5" fill="none" stroke-linecap="round"/>`,
+bola:c=>`<circle r="40" fill="#fff" stroke="${c.t}" stroke-width="4"/><polygon points="0,-14 13,-4 8,12 -8,12 -13,-4" fill="${c.t}"/><g stroke="${c.t}" stroke-width="3"><path d="M0-14V-40M13-4 38-12M8 12 23 32M-8 12-23 32M-13-4-38-12"/></g>`,
+nota:c=>`<path d="M-8 24V-30L34-40V16" stroke="${c.p}" stroke-width="6" fill="none" stroke-linejoin="round"/><path d="M-8-30 34-40V-26L-8-16Z" fill="${c.p}"/><ellipse cx="-20" cy="26" rx="14" ry="10" fill="${c.p}" transform="rotate(-20 -20 26)"/><ellipse cx="22" cy="18" rx="14" ry="10" fill="${c.p}" transform="rotate(-20 22 18)"/>`,
+sacola:c=>`<path d="M-16-16V-26A16 16 0 0 1 16-26V-16" fill="none" stroke="${c.t}" stroke-width="4"/><path d="M-36-16H36L31 42H-31Z" fill="${c.p}" stroke="${c.t}" stroke-width="3" stroke-linejoin="round"/><path d="M0 26C-20 14-18 0-9 0-5 0 0 4 0 8 0 4 5 0 9 0 18 0 20 14 0 26Z" fill="#fff"/>`,
+capelo:c=>`<path d="M-28-2V16C-14 26 14 26 28 16V-2L0 8Z" fill="${c.t}"/><path d="M0-30 50-12 0 6-50-12Z" fill="${c.t}" stroke="#fff" stroke-width="2"/><path d="M40-8V22" stroke="${c.a}" stroke-width="3"/><circle cx="40" cy="24" r="6" fill="${c.a}"/>`,
+cafe:c=>`<path d="M-14-20c-6-8 6-12 0-22M2-20c-6-8 6-12 0-22" stroke="${c.p}" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cy="40" rx="42" ry="7" fill="${c.a}"/><path d="M22-2h6a10 10 0 0 1 0 20h-6" fill="none" stroke="${c.t}" stroke-width="4"/><path d="M-30-10H22V14C22 30 10 38-4 38-18 38-30 30-30 14Z" fill="#fff" stroke="${c.t}" stroke-width="4"/><path d="M-12 12C-22 6-21-2-16-2-14-2-12 0-12 2-12 0-10-2-8-2-3-2-2 6-12 12Z" fill="${c.p}"/>`,
+laco:c=>`<path d="M0 0C-30-38-70-26-52 0-70 26-30 38 0 0ZM0 0C30-38 70-26 52 0 70 26 30 38 0 0Z" fill="${c.p}" stroke="${c.t}" stroke-width="3" stroke-linejoin="round"/><path d="M-6 8-24 50M6 8 24 50" stroke="${c.p}" stroke-width="9" stroke-linecap="round"/><circle r="10" fill="${c.a}" stroke="${c.t}" stroke-width="3"/>`,
+presente:c=>`<rect x="-36" y="-8" width="72" height="50" rx="4" fill="${c.p}" stroke="${c.t}" stroke-width="3"/><rect x="-42" y="-22" width="84" height="16" rx="4" fill="${c.p}" stroke="${c.t}" stroke-width="3"/><rect x="-6" y="-22" width="12" height="64" fill="${c.a}"/><path d="M0-22C-22-50-42-30-20-24M0-22C22-50 42-30 20-24" fill="none" stroke="${c.a}" stroke-width="6" stroke-linecap="round"/>`
+};
+const mot=(k,c)=>(M[k]||M.coracao)(c);
+
+/* paletas: nome, principal, destaque, fundo, texto */
+const PALS=[
+['Rosa Pink Art\'s','#e5207f','#ffc933','#fff5f9','#5a1030'],
+['Vermelho e branco','#d62839','#ffc933','#ffffff','#2b2b2b'],
+['São João','#e85d04','#ffba08','#fff8e7','#5c3317'],
+['Preto e dourado','#c9a227','#f1d27a','#fffdf5','#1a1a1a'],
+['Azul e prata','#2563eb','#b8c4d6','#f4f8ff','#0f2a5c'],
+['Lilás','#8b5cf6','#f9a8d4','#faf5ff','#3b1f63'],
+['Verde e dourado','#15803d','#eab308','#f5fbf3','#14361f'],
+['Pastel','#f08cb6','#8fcfee','#fffaf3','#6b4e5e'],
+['Laranja vibrante','#f15a24','#ffd166','#ffffff','#7a2810'],
+['Amarelo e marrom','#e8b90c','#fff1a8','#ffffff','#3a2416'],
+['Turquesa','#0e9aa7','#f6c85f','#f0fbfc','#0b3d42'],
+['Marrom e bege','#8b5e3c','#e0b483','#fdf7f0','#3e2618']];
+
+const CATS=[['todos','Todos'],['aniv','Aniversário'],['festas','Festas'],['fe','Religioso'],['infantil','Infantil'],['hobby','Hobbies e profissões'],['datas','Datas especiais'],['presentes','Presentes e marca']];
+/* tema: id, nome, categoria, desenho principal, laterais, paleta, frase, bandeirinhas */
+const TEMAS=[
+['rainha','Rainha','aniv','coroa',['coracao','estrela'],0,'Feliz aniversário!'],
+['coracoes','Corações','aniv','coracao',['coracao','estrela'],1,'Parabéns!'],
+['baloes','Balões','aniv','balao',['confete','estrela'],4,'É dia de festa!'],
+['brilho','Brilho e estrelas','aniv','estrela',['estrela','confete'],3,'Brilha muito!'],
+['floral','Floral','aniv','flor',['flor','coracao'],7,'Feliz aniversário'],
+['saojoao','São João','festas','fogueira',['milho','girassol'],2,'Viva São João!',1],
+['boteco','Boteco','festas','caneca',['confete','estrela'],8,'Hoje tem festa!'],
+['carnaval','Carnaval','festas','mascara',['confete','estrela'],5,'Bloco da alegria'],
+['natal','Natal','festas','arvore',['estrela','presente'],6,'Feliz Natal'],
+['familia','Família e fé','fe','biblia',['coracao','pomba'],9,'Deus é o bom Pastor'],
+['batizado','Batizado','fe','pomba',['estrela','coracao'],4,'Meu batizado'],
+['comunhao','Primeira comunhão','fe','pomba',['flor','estrela'],3,'Primeira Eucaristia'],
+['dino','Dinossauros','infantil','dino',['estrela','balao'],6,'Parabéns, campeão!'],
+['mar','Fundo do mar','infantil','peixe',['peixe','estrela'],10,'Mergulhe na festa'],
+['espaco','Espaço','infantil','foguete',['estrela','estrela'],4,'Rumo às estrelas'],
+['arcoiris','Arco-íris','infantil','arcoiris',['estrela','coracao'],7,'Dia colorido'],
+['borboletas','Borboletas','infantil','borboleta',['flor','borboleta'],5,'Voando alto'],
+['futebol','Futebol','hobby','bola',['estrela','estrela'],6,'Craque da festa'],
+['musica','Música','hobby','nota',['nota','estrela'],3,'No ritmo da festa'],
+['compras','Rainha das compras','hobby','sacola',['presente','coracao'],8,'Rainha das compras'],
+['cafe','Café','hobby','cafe',['coracao','estrela'],11,'Movida a café'],
+['formatura','Formatura','datas','capelo',['estrela','estrela'],3,'Formou!'],
+['maes','Dia das Mães','datas','flor',['coracao','flor'],0,'Mãe, te amo'],
+['namorados','Namorados','datas','coracao',['coracao','coracao'],1,'Meu amor'],
+['cha','Chá revelação','datas','laco',['coracao','estrela'],7,'Menino ou menina?'],
+['lembranca','Lembrancinha','presentes','presente',['coracao','estrela'],0,'Obrigada pela presença'],
+['mimo','Presente especial','presentes','laco',['coracao','estrela'],3,'Feito para você'],
+['marca','Sua marca','presentes','sacola',['estrela','estrela'],3,'Obrigada pela compra']];
+const TM={};TEMAS.forEach(t=>TM[t[0]]=t);
+
+const PECAS=[['topo','Topo de bolo'],['convite','Convite'],['caixa','Caixinha'],['tag','Tag'],['adesivo','Adesivo']];
+const LETRAS=[['caveat','Manuscrita',"Caveat,cursive",.42,700],['dancing','Elegante',"'Dancing Script',cursive",.5,700],['baloo','Divertida',"'Baloo 2',Nunito,sans-serif",.56,800],['nunito','Arredondada',"Nunito,sans-serif",.6,900]];
+
+/* cards de peças */
+const ICO={topo:'coroa',convite:'coracao',caixa:'presente',tag:'laco',adesivo:'estrela',imp:'flor'};
+const PC0={p:'#e5207f',a:'#ffc933',f:'#fff5f9',t:'#5a1030'};
+const CARDS=[['topo','Topos de bolo','Nome, idade e tema no bolo'],['convite','Convites','Aniversário, chá, batizado e mais'],['caixa','Caixinhas e lembrancinhas','Mimos para os convidados'],['tag','Tags','Para presentes e embalagens'],['adesivo','Adesivos','Redondos, para fechar e decorar'],['imp','Impressão','Sua arte no papel']];
+$('cards').innerHTML=CARDS.map(c=>{const svg=`<svg viewBox="-60 -60 120 120" aria-hidden="true"><g transform="scale(.9)">${mot(ICO[c[0]],PC0)}</g></svg>`;
+  return c[0]==='imp'?`<a class="pc" target="_blank" rel="noopener" href="${wa("Olá, Pink Art's! Quero um orçamento de impressão.")}">${svg}<div><b>${c[1]}</b><span>${c[2]}</span></div></a>`
+  :`<button type="button" class="pc" data-peca="${c[0]}">${svg}<div><b>${c[1]}</b><span>${c[2]}</span></div></button>`}).join('');
+
+/* controles */
+const radios=(box,name,list,lab)=>{$(box).innerHTML=list.map((x,i)=>`<input type="radio" name="${name}" id="${name}-${x[0]}" value="${x[0]}"${i===0?' checked':''}><label for="${name}-${x[0]}">${lab?lab(x):esc(x[1])}</label>`).join('')};
+radios('pecas','peca',PECAS);
+radios('letras','letra',LETRAS);
+radios('cats','cat',CATS);
+const pc=i=>({p:PALS[i][1],a:PALS[i][2],f:PALS[i][3],t:PALS[i][4]});
+$('temas').innerHTML=TEMAS.map((t,i)=>`<input type="radio" name="tema" id="tema-${t[0]}" value="${t[0]}"${i===0?' checked':''}><label for="tema-${t[0]}" data-cat="${t[2]}"><svg viewBox="-60 -60 120 120" aria-hidden="true"><circle r="58" fill="${pc(t[5]).f}" stroke="#0001"/><g transform="scale(.78)">${mot(t[3],pc(t[5]))}</g></svg>${esc(t[1])}</label>`).join('');
+$('pals').innerHTML=PALS.map((p,i)=>`<input type="radio" name="pal" id="pal-${i}" value="${i}"${i===0?' checked':''}><label for="pal-${i}"><span class="sw"><i style="background:${p[1]}"></i><i style="background:${p[2]}"></i><i style="background:${p[3]}"></i><i style="background:${p[4]}"></i></span>${esc(p[0])}</label>`).join('');
+
+const sel=n=>{const e=document.querySelector(`input[name="${n}"]:checked`);return e?e.value:null};
+const check=(n,v)=>{const e=$(n+'-'+v);if(e)e.checked=true};
+const setPal=i=>{const p=PALS[i];$('cp').value=p[1];$('ca').value=p[2];$('cf').value=p[3];$('ct').value=p[4];check('pal',i)};
+let fraseLivre=false;
+
+$('cats').addEventListener('change',()=>{const c=sel('cat');document.querySelectorAll('#temas label').forEach(l=>l.hidden=c!=='todos'&&l.dataset.cat!==c)});
+$('temas').addEventListener('change',()=>{const t=TM[sel('tema')];if(!t)return;setPal(t[5]);if(!fraseLivre||!$('frase').value.trim()){$('frase').value=t[6];fraseLivre=false}upd()});
+$('pals').addEventListener('change',()=>{setPal(+sel('pal'));upd()});
+['cp','ca','cf','ct'].forEach(id=>$(id).addEventListener('input',()=>{const e=document.querySelector('input[name="pal"]:checked');if(e)e.checked=false;upd()}));
+$('frase').addEventListener('input',e=>{if(e.isTrusted)fraseLivre=true});
+$('num').addEventListener('input',()=>{const v=$('num').value.replace(/\D/g,'');if(v!==$('num').value)$('num').value=v});
+$('f').addEventListener('input',upd);$('f').addEventListener('change',upd);
+$('f').addEventListener('submit',e=>e.preventDefault());
+
+/* cards levam para o personalizador */
+$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-peca]');if(!b)return;check('peca',b.dataset.peca);upd();$('monte').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+
+/* utilidades de texto e data */
+const fit=(t,maxW,base,k)=>Math.max(14,Math.min(base,maxW/(Math.max(t.length,1)*k)));
+const hoje=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const br=iso=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(iso||'');return m?m[3]+'/'+m[2]+'/'+m[1]:''};
+const flags=(w,y)=>{const cs=['#e63946','#ffb703','#2a9d8f','#3a86ff','#fb5607','#8338ec'];let s=`<path d="M0 ${y}Q${w/2} ${y+26} ${w} ${y}" fill="none" stroke="#7a4a24" stroke-width="2"/>`;const n=9;for(let i=0;i<n;i++){const t=(i+.5)/n,x=w*t,yy=y+52*t*(1-t);s+=`<path d="M${(x-10).toFixed(1)} ${yy.toFixed(1)}h20l-10 18z" fill="${cs[i%6]}"/>`}return s};
+const DEFS='<defs><filter id="sk" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#000" flood-opacity=".18"/></filter></defs>';
+const nomeT=(s,x,y,fs,fill)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="${s.F[2]}" font-weight="${s.F[4]}" font-size="${fs.toFixed(1)}" fill="${fill}" stroke="#fff" stroke-width="${(fs/7).toFixed(1)}" paint-order="stroke" stroke-linejoin="round">${esc(s.n)}</text>`;
+const txt=(x,y,t,fs,fill)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="${fs.toFixed(1)}" fill="${fill}">${esc(t)}</text>`;
+
+/* prévias */
+const P={
+topo:(c,s)=>{const fs=fit(s.n,250,60,s.F[3]),pf=fit(s.ph,136,18,.52);
+  const dir=s.num?`<text x="262" y="214" text-anchor="middle" font-family="'Baloo 2',Nunito,sans-serif" font-weight="800" font-size="${s.num.length>2?40:56}" fill="${c.p}" stroke="#fff" stroke-width="8" paint-order="stroke" stroke-linejoin="round">${esc(s.num)}</text>`:`<g transform="translate(262 190) scale(.48)">${mot(s.t[4][1],c)}</g>`;
+  return `<svg viewBox="0 0 320 360" role="img" aria-label="Prévia do topo de bolo">${DEFS}<rect width="320" height="360" rx="18" fill="${c.f}"/>${s.t[7]?flags(320,6):''}
+  <g stroke="#c9ced6" stroke-width="3" stroke-linecap="round"><line x1="160" y1="150" x2="160" y2="262"/><line x1="58" y1="210" x2="74" y2="262"/><line x1="262" y1="214" x2="246" y2="262"/></g>
+  <path d="M42 262V322C42 334 95 344 160 344S278 334 278 322V262Z" fill="#fbf6ef" stroke="#e5d9cb" stroke-width="2"/><rect x="42" y="298" width="236" height="12" fill="${c.a}"/>
+  <ellipse cx="160" cy="262" rx="118" ry="18" fill="#fffdf9" stroke="#e5d9cb" stroke-width="2"/>
+  <g filter="url(#sk)"><g transform="translate(160 64) scale(.8)">${mot(s.t[3],c)}</g>${nomeT(s,160,146,fs,c.p)}<g transform="translate(58 190) scale(.48)">${mot(s.t[4][0],c)}</g>${dir}
+  ${s.ph?`<g transform="translate(160 226)"><rect x="-76" y="-20" width="152" height="40" rx="20" fill="#fff" stroke="${c.p}" stroke-width="3"/>${txt(0,6,s.ph,pf,c.t)}</g>`:''}</g></svg>`},
+convite:(c,s)=>{const fs=fit(s.n,230,70,s.F[3]),pf=fit(s.ph,230,24,.52),d=br(s.data);let y=244;
+  let h=`<svg viewBox="0 0 300 400" role="img" aria-label="Prévia do convite">${DEFS}<rect x="6" y="6" width="288" height="388" rx="16" fill="${c.f}" stroke="${c.t}" stroke-opacity=".25" stroke-width="2"/><rect x="20" y="20" width="260" height="360" rx="10" fill="none" stroke="${c.p}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>${s.t[7]?`<g transform="translate(20 24)">${flags(260,0)}</g>`:''}
+  <g filter="url(#sk)"><g transform="translate(150 104) scale(.78)">${mot(s.t[3],c)}</g></g>${nomeT(s,150,208,fs,c.p)}`;
+  if(s.num){h+=txt(150,y,s.num+(s.num==='1'?' ano':' anos'),24,c.t);y+=34}
+  if(s.ph){h+=txt(150,y,s.ph,pf,c.t);y+=34}
+  if(d)h+=txt(150,Math.max(y,300),d,18,c.p);
+  return h+`<g transform="translate(54 350) scale(.3)">${mot(s.t[4][0],c)}</g><g transform="translate(246 350) scale(.3)">${mot(s.t[4][1],c)}</g></svg>`},
+caixa:(c,s)=>{const fs=fit(s.n,92,30,s.F[3]);
+  return `<svg viewBox="0 0 320 340" role="img" aria-label="Prévia da caixinha">${DEFS}<rect width="320" height="340" rx="18" fill="${c.f}"/><rect width="320" height="340" rx="18" fill="${c.t}" opacity=".05"/><ellipse cx="160" cy="312" rx="110" ry="10" fill="#000" opacity=".08"/>
+  <rect x="70" y="150" width="180" height="158" rx="6" fill="${c.f}" stroke="${c.t}" stroke-width="3"/><rect x="152" y="150" width="16" height="158" fill="${c.a}"/><rect x="58" y="122" width="204" height="38" rx="6" fill="${c.p}" stroke="${c.t}" stroke-width="3"/><rect x="152" y="122" width="16" height="38" fill="${c.a}"/>
+  <g transform="translate(160 112) scale(.55)">${M.laco({p:c.a,a:c.p,t:c.t})}</g>
+  <g filter="url(#sk)"><circle cx="160" cy="232" r="56" fill="#fff" stroke="${c.p}" stroke-width="3"/><g transform="translate(160 214) scale(.36)">${mot(s.t[3],c)}</g>${nomeT(s,160,264,fs,c.p)}</g></svg>`},
+tag:(c,s)=>{const fs=fit(s.n,170,52,s.F[3]),pf=fit(s.ph,170,19,.52);
+  return `<svg viewBox="0 0 240 380" role="img" aria-label="Prévia da tag">${DEFS}<path d="M120 0V90" stroke="${c.p}" stroke-width="4"/><g filter="url(#sk)"><rect x="20" y="70" width="200" height="296" rx="18" fill="${c.f}" stroke="${c.t}" stroke-opacity=".3" stroke-width="2"/></g><circle cx="120" cy="100" r="11" fill="#fff" stroke="${c.t}" stroke-width="3"/>
+  <g transform="translate(120 184) scale(.72)">${mot(s.t[3],c)}</g>${nomeT(s,120,282,fs,c.p)}${s.ph?txt(120,320,s.ph,pf,c.t):''}</svg>`},
+adesivo:(c,s)=>{const fs=fit(s.n,190,48,s.F[3]),pf=fit(s.ph,180,19,.52),num=s.num?txt(150,s.ph?250:226,s.num+(s.num==='1'?' ano':' anos'),18,c.p):'';
+  return `<svg viewBox="0 0 300 300" role="img" aria-label="Prévia do adesivo">${DEFS}<g filter="url(#sk)"><circle cx="150" cy="150" r="140" fill="${c.f}" stroke="#fff" stroke-width="6"/></g><circle cx="150" cy="150" r="124" fill="none" stroke="${c.p}" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <g transform="translate(150 98) scale(.6)">${mot(s.t[3],c)}</g>${nomeT(s,150,190,fs,c.p)}${s.ph?txt(150,220,s.ph,pf,c.t):''}${num}</svg>`}
+};
+
+/* estado lido sempre do formulário */
+function ler(){const t=TM[sel('tema')]||TEMAS[0],F=LETRAS.find(l=>l[0]===sel('letra'))||LETRAS[0],pi=sel('pal');
+  return {peca:sel('peca')||'topo',t,F,pal:pi===null?null:+pi,c:{p:$('cp').value,a:$('ca').value,f:$('cf').value,t:$('ct').value},
+    nomeReal:$('nome').value.trim(),n:$('nome').value.trim()||'Seu nome',num:$('num').value.trim(),ph:$('frase').value.trim(),
+    cliente:$('cliente').value.trim(),qtd:$('qtd').value.trim(),data:$('data').value,receber:$('receber').value,bairro:$('bairro').value.trim(),obs:$('obs').value.trim()}}
+
+function mensagem(s){const peca=PECAS.find(p=>p[0]===s.peca)[1];
+  const L=["Olá, Pink Art's! Montei um pedido no site e quero um orçamento.",'',`*Peça:* ${peca}`,`*Tema:* ${s.t[1]}`];
+  if(s.nomeReal)L.push(`*Nome na arte:* ${s.nomeReal}`);
+  if(s.num)L.push(`*Idade/número:* ${s.num}`);
+  if(s.ph)L.push(`*Frase:* ${s.ph}`);
+  L.push(`*Letra:* ${s.F[1]}`);
+  L.push(s.pal!==null?`*Cores:* paleta ${PALS[s.pal][0]}`:`*Cores:* personalizadas (principal ${s.c.p}, destaque ${s.c.a}, fundo ${s.c.f}, texto ${s.c.t})`);
+  L.push(`*Quantidade:* ${s.qtd||'1'}`);
+  if(s.data)L.push(`*Data do evento:* ${br(s.data)}`);
+  L.push(`*Recebimento:* ${s.receber}${s.receber==='Entrega'&&s.bairro?' – bairro '+s.bairro:''}`);
+  if(s.cliente)L.push(`*Meu nome:* ${s.cliente}`);
+  if(s.obs)L.push(`*Observações:* ${s.obs}`);
+  return L.join('\n')}
+
+function erros(s){const e=[];const q=Number(s.qtd);
+  if(!s.qtd||!Number.isInteger(q)||q<1||q>9999)e.push('Quantidade: use um número inteiro entre 1 e 9999.');
+  if(s.data&&s.data<hoje())e.push('Data do evento: a data escolhida já passou.');
+  if(s.receber==='Entrega'&&!s.bairro)e.push('Bairro: informe o bairro para a entrega.');
+  return e}
+
+let msgAtual='';
+function upd(){const s=ler();$('prev').innerHTML=P[s.peca](s.c,s);msgAtual=mensagem(s);$('msg').value=msgAtual;$('envia').href=wa(msgAtual);if(!$('erro').hidden&&!erros(s).length)$('erro').hidden=true;salvar(s)}
+
+$('envia').addEventListener('click',e=>{const s=ler(),er=erros(s);if(er.length){e.preventDefault();$('erro').innerHTML='Confira antes de enviar:<ul>'+er.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';$('erro').hidden=false;$('erro').scrollIntoView({block:'center'});return}
+  $('envia').href=wa(mensagem(s));$('okmsg').textContent='Abrindo o WhatsApp. Se não abrir, use "Copiar mensagem" e cole na conversa com (71) 98380-6545.'});
+
+/* copiar com alternativa manual */
+const aviso=t=>{$('okmsg').textContent=t;clearTimeout(aviso.t);aviso.t=setTimeout(()=>$('okmsg').textContent='',4000)};
+$('copiar').addEventListener('click',()=>{const manual=()=>{$('det').open=true;$('msg').focus();$('msg').select();aviso('Mensagem selecionada. Copie e cole no WhatsApp.')};
+  try{navigator.clipboard.writeText(msgAtual).then(()=>aviso('Mensagem copiada.'),manual)}catch(_){manual()}});
+$('cpnum').addEventListener('click',function(){const b=this,ok=()=>{b.textContent='Copiado!';setTimeout(()=>b.textContent='Copiar número',1800)};
+  const manual=()=>{const r=document.createRange();r.selectNodeContents($('tel'));const g=getSelection();g.removeAllRanges();g.addRange(r)};
+  try{navigator.clipboard.writeText('(71) 98380-6545').then(ok,manual)}catch(_){manual()}});
+
+/* recomeçar com confirmação em dois toques */
+let conf=0;
+$('limpar').addEventListener('click',()=>{const b=$('limpar');if(!conf){conf=1;b.textContent='Toque de novo para apagar';setTimeout(()=>{conf=0;b.textContent='Recomeçar'},3000);return}
+  conf=0;b.textContent='Recomeçar';$('f').reset();check('peca','topo');check('letra','caveat');check('cat','todos');document.querySelectorAll('#temas label').forEach(l=>l.hidden=false);check('tema',TEMAS[0][0]);setPal(TEMAS[0][5]);$('frase').value=TEMAS[0][6];fraseLivre=false;$('erro').hidden=true;
+  try{localStorage.removeItem(KEY)}catch(_){}upd();aviso('Pedido apagado.')});
+
+/* rascunho no navegador da cliente */
+const CAMPOS=['nome','num','frase','cliente','qtd','data','bairro','obs'];
+function salvar(s){try{const o={v:1,peca:s.peca,tema:s.t[0],letra:s.F[0],pal:s.pal,c:s.c,receber:s.receber,fraseLivre};CAMPOS.forEach(k=>o[k]=$(k).value);localStorage.setItem(KEY,JSON.stringify(o))}catch(_){}}
+function restaurar(){let o=null;try{o=JSON.parse(localStorage.getItem(KEY)||'null')}catch(_){o=null}
+  if(!o||o.v!==1){setPal(TEMAS[0][5]);$('frase').value=TEMAS[0][6];return}
+  if(PECAS.some(p=>p[0]===o.peca))check('peca',o.peca);
+  if(TM[o.tema])check('tema',o.tema);
+  if(LETRAS.some(l=>l[0]===o.letra))check('letra',o.letra);
+  const hex=/^#[0-9a-f]{6}$/i;
+  if(Number.isInteger(o.pal)&&PALS[o.pal])setPal(o.pal);
+  else if(o.c&&['p','a','f','t'].every(k=>hex.test(o.c[k]))){$('cp').value=o.c.p;$('ca').value=o.c.a;$('cf').value=o.c.f;$('ct').value=o.c.t;const e=document.querySelector('input[name="pal"]:checked');if(e)e.checked=false}
+  else setPal(TEMAS[0][5]);
+  if(['A combinar','Retirada','Entrega'].includes(o.receber))$('receber').value=o.receber;
+  CAMPOS.forEach(k=>{if(typeof o[k]==='string')$(k).value=o[k].slice(0,400)});
+  if(!$('qtd').value)$('qtd').value='1';
+  fraseLivre=!!o.fraseLivre}
+restaurar();upd();
+
+/* botão flutuante some sobre o personalizador */
+const fab=$('fab');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>fab.classList.toggle('off',x.isIntersecting)),{rootMargin:'-20% 0px -20% 0px'});io.observe($('monte'))}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
